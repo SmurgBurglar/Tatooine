@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "Plasma/Wallpaper",
+    "KPlugin": {
+        "Description": "Slideshow that reveals the next wallpaper with classic space-opera film wipes",
+        "Icon": "preferences-desktop-wallpaper",
+        "Id": "local.swipe",
+        "License": "MIT",
+        "Name": "Swipe",
+        "Version": "4.9"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}

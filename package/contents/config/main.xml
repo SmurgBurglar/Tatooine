@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0 http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="General">
+    <!-- All listed folders, and which of them are unticked -->
+    <entry name="Folders" type="StringList"><default>file:///usr/share/wallpapers/cachyos-wallpapers</default></entry>
+    <entry name="FoldersOff" type="StringList"><default></default></entry>
+    <!-- Enabled picture-of-the-day providers -->
+    <entry name="Providers" type="StringList"><default></default></entry>
+    <entry name="FillMode" type="Int"><default>2</default></entry>
+    <entry name="Color" type="Color"><default>#000000</default></entry>
+    <!-- Rest on a plain colour, showing wallpapers only during the swipe -->
+    <entry name="Glimpse" type="Bool"><default>false</default></entry>
+    <entry name="GlimpseColor" type="Color"><default>#101418</default></entry>
+    <entry name="GlimpseWidth" type="Int"><default>40</default></entry>
+    <entry name="Interval" type="Int"><default>300</default></entry>
+    <!-- No swipes behind a maximized or full-screen window or the lock screen -->
+    <entry name="PauseHidden" type="Bool"><default>true</default></entry>
+    <!-- 0: by name, 1: random, 2: most similar next -->
+    <entry name="Order" type="Int"><default>2</default></entry>
+    <entry name="Duration" type="Int"><default>2000</default></entry>
+    <entry name="Pulses" type="Int"><default>5</default></entry>
+    <!-- One bit per entry; for wipes, the style in swipe.frag minus one -->
+    <entry name="Wipes" type="Int"><default>511</default></entry>
+    <entry name="Directions" type="Int"><default>255</default></entry>
+    <entry name="BusiestLast" type="Bool"><default>true</default></entry>
+    <entry name="AimIris" type="Bool"><default>true</default></entry>
+    <entry name="Pause" type="Int"><default>150</default></entry>
+    <entry name="Snap" type="Int"><default>30</default></entry>
+    <entry name="Softness" type="Int"><default>5</default></entry>
+    <entry name="Wave" type="Int"><default>0</default></entry>
+    <entry name="LastImage" type="String"><default></default></entry>
+  </group>
+</kcfg>
