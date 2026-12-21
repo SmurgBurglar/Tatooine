@@ -20,7 +20,7 @@ WallpaperItem {
         }
     }
 
-    // Loaded separately, so that Swipe still works if Plasma lacks a part of it.
+    // Loaded separately, so that the slideshow still works if Plasma lacks a part of it.
     Loader {
         id: hiddenCheck
         anchors.fill: parent
@@ -181,7 +181,7 @@ WallpaperItem {
             }
         }
         onFailed: source => {
-            console.warn("Swipe: cannot load", source);
+            console.warn("Tatooine: cannot load", source);
             similarOrder.markSeen(source);
             if (++root.failures < allSources.urls.length) {
                 const index = allSources.indexOf(source);

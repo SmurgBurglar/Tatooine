@@ -1,6 +1,6 @@
 # Tatooine
 
-A wallpaper slideshow for KDE Plasma 6 that changes pictures with classic space-opera film wipes. In Plasma's settings the plugin is called **Swipe**.
+A wallpaper slideshow for KDE Plasma 6 that changes pictures with classic space-opera film wipes.
 
 > **AI disclosure:** all of the code and documentation in this repository was written by an AI, [Claude](https://claude.com/claude-code) by Anthropic, using Claude Code. A person decided what it should do and tried it out on their own desktop. The testing described below was also done by the AI. Please read the code before relying on it.
 
@@ -24,7 +24,7 @@ git clone https://github.com/SmurgBurglar/Tatooine.git
 ./Tatooine/install.sh
 ```
 
-Then right-click the desktop, choose **Desktop and Wallpaper**, and set the wallpaper type to **Swipe**.
+Then right-click the desktop, choose **Desktop and Wallpaper**, and set the wallpaper type to **Tatooine**.
 
 After an update, restart Plasma's shell to load the new version:
 

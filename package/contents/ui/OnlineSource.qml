@@ -2,7 +2,7 @@ import QtQuick
 import org.kde.plasma.wallpapers.potd
 
 // One of Plasma's "Picture of the Day" providers. Plasma downloads, caches and
-// refreshes the picture. Kept in its own file so that Swipe still works when
+// refreshes the picture. Kept in its own file so that the slideshow still works when
 // that part of Plasma (kdeplasma-addons) is not installed.
 Item {
     id: source
